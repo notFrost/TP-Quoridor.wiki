@@ -1,23 +1,11 @@
-# Complejidad Algorítmica
+> # Complejidad Algorítmica
 
 > ## Integrantes
-Arteaga, Elvia
+* Elvia Artega - u201616507
 
-Código: u201616507
+* Diego Pereira - u201723546
 
-U201616507@upc.edu.pe
-
-Pereira, Diego
-
-Código: u201723546
-
-U201723546@upc.edu.pe
-
-Livia, Diego
-
-Código: u201612753
-
-U201612753@upc.edu.pe
+* Diego Livia - u201612753
 
 > ## 1. Introducción
 
