@@ -38,14 +38,25 @@ El juego consiste en un mapa de cuadros de dimensiones de 9x9 con 20 paredes y c
 
 Para la creación y edición del documento del proyecto se estará usando el sistema de composición de texto LaTex y siendo editado en la herramienta OverLeaf. Como desarrolladores implementaremos nuestros algoritmos y el desarrollo del juego en el lenguaje Python. Luego se definirá un mismo editor de código para que el trabajo sea lo más elocuente. Tal como mencionado anteriormente el Mara será implementado en una matriz con el fin de facilitar el algoritmo de los Bot. Para el desarrollo de este último se presentarán 3 diferentes tipos de algoritmos para poder realizar los movimientos de cada jugador. Para una facilidad de trabajo en equipo estaremos utilizando la plataforma de GitHub. En esta se creará un repositorio nos ayudará a poder tener distintas versiones del proyecto para poder corregir los errores que podríamos tener.
 
-> ## 7. Conclusiones
+> ## 4. Conclusiones
 
 El Proyecto nos presentó nuevos horizontes, el uso de algoritmos y el manejo de grafos como en juegos e incluso en otros proyectos no ayudarán a volverlos más moldeables y menos estáticos. Gracias al uso de los sistemas de búsqueda se pueden realizar proyectos tales como la configuración de la IA siguiendo un algoritmo, predicción de movimientos,etc. En conclusión, el algoritmo designado por nosotros es el A*, debido a ser más intuitivo, consume menos memoria y tiempo en el momento de ejecución con los otros algoritmos. 
 
-> ## 8. Bibliografía
+> ## 5. Bibliografía
 
-https://pdfs.semanticscholar.org/acad/6962a9bb3eb3fde4272f476d6625eb0a8182.pdf
+Bezakova, I., Heliotis, J. E. Strout, S. P. (2013, Marzo). Board game strategies in introductory computer science. In Proceeding of the 44th ACM technical symposium on Computer science education (pp. 17-22). Recuperado de: [https://cs.bemidjistate.edu/fneville/CS1BoardGames.pdf](https://cs.bemidjistate.edu/fneville/CS1BoardGames.pdf)
+ 
+Glendenning. L(2005, Mayo). Mastering Quoridor. Recuperado de: [http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.100.5204&rep=rep1&type=pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.100.5204&rep=rep1&type=pdf) Mertens.
 
-https://project.dke.maastrichtuniversity.nl/games/files/bsc/Mertens_BSc-paper.pdf
+P(2006, 	Junio) 	A 	Quoridor-playing 	Agent. 	Recuperado 	de: [http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.134.5605&rep=rep1&type=pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.134.5605&rep=rep1&type=pdf)
+ 
+Respall, V. M. (2018, Junio). Quoridor Agent using Monte Carlo Tree Search (pp. 25-29).Recuperado de: [https://upcommons.upc.edu/bitstream/handle/2117/127676/131875.pdf?sequence=1&isAllow](https://upcommons.upc.edu/bitstream/handle/2117/127676/131875.pdf?sequence=1&isAllow)
+ 
+TechWithTim. (2020, 16 julio). A* Pathfinding Visualization Tutorial - Python A* Path 
+Finding Tutorial [Vídeo]. YouTube. Recuperado de: [https://www.youtube.com/watch?v=JtiK0DOeI4A&t=2382s&ab_channel=TechWithTim](https://www.youtube.com/watch?v=JtiK0DOeI4A&t=2382s&ab_channel=TechWithTim)
 
-https://ikereizagirre.files.wordpress.com/2018/03/quoridor-a-board-game-ai.pdf
+[https://pdfs.semanticscholar.org/acad/6962a9bb3eb3fde4272f476d6625eb0a8182.pdf](https://pdfs.semanticscholar.org/acad/6962a9bb3eb3fde4272f476d6625eb0a8182.pdf)
+
+[https://project.dke.maastrichtuniversity.nl/games/files/bsc/Mertens_BSc-paper.pdf](https://project.dke.maastrichtuniversity.nl/games/files/bsc/Mertens_BSc-paper.pdf)
+
+[https://ikereizagirre.files.wordpress.com/2018/03/quoridor-a-board-game-ai.pdf](https://ikereizagirre.files.wordpress.com/2018/03/quoridor-a-board-game-ai.pdf)
